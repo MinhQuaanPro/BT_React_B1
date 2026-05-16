@@ -1,0 +1,43 @@
+/* Transition mượt mà khi đổi view */
+.card {
+  transition: all 0.3s ease;
+}
+
+/* Highlight nút đang chọn */
+.btn-link.text-primary {
+  background-color: rgba(13, 110, 253, 0.1);
+  border-radius: 50%;
+  padding: 8px !important;
+}
+
+/* Responsive improvements */
+@media (max-width: 768px) {
+  .container, .container-md, .container-lg {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+}
+/* Force responsive menu */
+@media (max-width: 767px) {
+  .navbar-collapse {
+    display: none !important;
+  }
+  
+  .navbar-collapse.show {
+    display: block !important;
+  }
+  
+  .navbar-toggler {
+    display: block !important;
+  }
+}
+
+@media (min-width: 768px) {
+  .navbar-collapse {
+    display: flex !important;
+  }
+  
+  .navbar-toggler {
+    display: none !important;
+  }
+}
