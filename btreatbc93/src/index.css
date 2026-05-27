@@ -41,3 +41,23 @@
     display: none !important;
   }
 }
+
+/* Hover effect cho card */
+.hover-shadow {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hover-shadow:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.175) !important;
+}
+
+.hover-shadow:hover .card-img-top {
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+}
+
+/* Smooth transition */
+.transition-all {
+  transition: all 0.3s ease;
+}
